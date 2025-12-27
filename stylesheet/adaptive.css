@@ -1,0 +1,317 @@
+@media (max-width: 767px) {
+  :root {
+    --artboard-w: 375px;
+
+    --hero-h: 400px;
+    --persona-h: 230px;
+    --masks-h: 320px;
+    --tickets-h: 820px;
+
+    --tickets-top-block-h: calc(var(--tickets-h) * 0.5);
+
+    --tickets-gap: 0px;
+    --clapper-text-top: 150px;
+    --clapper-text-left: 0px;
+    --clapper-text-w: calc(100% - 36px);
+    --mask-person-top: 150px;
+    --clapper-cycle: 16s;
+
+    --final-h: 520px;
+    --artboard-h: calc(var(--final-top) + var(--final-h));
+  }
+
+  .hero__bg {
+    inset: 0;
+    height: var(--hero-h);
+  }
+
+  .clapper {
+    animation: none;
+  }
+
+  .clapper__top {
+    display: none;
+    animation: none;
+    transform: none;
+  }
+
+  .clapper__base {
+    display: none;
+  }
+  .clapper__img {
+    display: block;
+  }
+
+  .finalBand .clapper__text {
+    animation: clapperTextReveal var(--clapper-cycle) ease-in-out infinite !important;
+  }
+  .finalBand .clapper__track {
+    animation: clapperTextFlightLR var(--clapper-cycle) linear infinite !important;
+  }
+
+  .hero__lights {
+    left: 20px;
+    top: -20px;
+    width: 335px;
+    height: 130px;
+  }
+
+  .hero__curtain--left {
+    left: -50px;
+    width: 130px;
+    height: 450px;
+  }
+
+  .hero__curtain--right {
+    left: 295px;
+    width: 150px;
+    height: 450px;
+  }
+
+  .hero__microphone {
+    left: 80px;
+    top: 120px;
+    width: 215px;
+    height: 310px;
+  }
+
+  .stage--cream {
+    left: 20px;
+    top: 325px;
+    width: 335px;
+    height: 100px;
+  }
+
+  .stage--black {
+    left: 50px;
+    top: 345px;
+    width: 275px;
+    height: 70px;
+  }
+
+  .stage--wine {
+    left: 70px;
+    top: 360px;
+    width: 235px;
+    height: 50px;
+  }
+
+  .soundWord {
+    font-size: clamp(10px, calc(18px * var(--layout-scale)), 18px);
+    text-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+  }
+
+  .flickerTitle__line {
+    font-size: 60px;
+    line-height: 1.1;
+  }
+
+  .flickerTitle__line--persona {
+    left: 12px;
+    top: 30px;
+  }
+
+  .flickerTitle__line--dramatis {
+    left: 10px;
+    top: 110px;
+  }
+
+  .ticker--left {
+    height: 180px;
+  }
+
+  .maskItem {
+    width: 240px;
+    height: 135px;
+    border-radius: 8px;
+  }
+
+  .masksBand__text {
+    display: block;
+    top: 180px;
+    height: 140px;
+  }
+
+  .masksBand__staticText {
+    display: none;
+  }
+
+  .tickerText {
+    font-size: 56px;
+  }
+
+  .ticketsBand__left,
+  .ticketsBand__right {
+    display: none;
+  }
+
+  .ticketsBand {
+    overflow: visible;
+  }
+
+  .ticketsBand__block {
+    inset: auto;
+    left: 0;
+    right: 0;
+    overflow: hidden;
+  }
+
+  .ticketsBand__block--tickets {
+    top: 0;
+    height: var(--tickets-top-block-h);
+    background: var(--c-sand);
+  }
+
+  .ticketsBand__block--mask {
+    top: var(--tickets-top-block-h);
+    height: calc(var(--tickets-h) - var(--tickets-top-block-h));
+    background: var(--c-cream);
+    overflow: visible;
+  }
+
+  .ticketsBand__left {
+    width: 187.5px;
+    top: 25px;
+  }
+
+  .ticketsBand__right {
+    left: 187.5px;
+    width: 187.5px;
+    top: 25px;
+  }
+
+  .maskStick {
+    width: 330px;
+  }
+
+  .maskStick--right {
+    left: 50%;
+    top: auto;
+    transform: translateX(-50%);
+  }
+
+  .ticketsBand__block--mask .maskStick--right {
+    top: 0 !important;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    transform: translateY(30px);
+  }
+
+  .maskStick__mask {
+    top: 35px;
+  }
+  .ticketsBand__block--mask .maskStick__person {
+    height: 100%;
+  }
+  .ticketsBand__block--mask .maskStick__black,
+  .ticketsBand__block--mask .maskStick__white,
+  .ticketsBand__block--mask .maskStick__mask {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .ticketsBand__block--mask .maskStick__mask {
+    top: 0;
+    left: 0;
+  }
+
+  .ticketsFan {
+    left: 50%;
+    top: 0px;
+    width: 320px;
+    height: 380px;
+    transform: translateX(-50%);
+  }
+
+  .ticketImg {
+    width: 200px;
+  }
+
+  .ticketImg--1 {
+    width: 220px;
+    --x: 110px;
+    --y: 80px;
+    z-index: 6;
+  }
+
+  .ticketImg--2 {
+    width: 180px;
+    --x: 0px;
+    --y: -25px;
+    z-index: 3;
+  }
+
+  .ticketImg--3 {
+    width: 200px;
+    --x: 25px;
+    --y: -60px;
+    z-index: 4;
+  }
+
+  .ticketImg--4 {
+    width: 195px;
+    --x: -55px;
+    --y: -45px;
+    z-index: 5;
+  }
+
+  .ticketImg--5 {
+    width: 240px;
+    --x: -120px;
+    --y: 70px;
+    z-index: 2;
+  }
+
+  .ticketImg--6 {
+    width: 175px;
+    --x: 60px;
+    --y: -40px;
+    z-index: 1;
+  }
+
+  .finalBand__bg {
+    left: -3px;
+    top: 50px;
+    width: 381px;
+    height: 350px;
+  }
+
+  .filmStrip {
+    left: 50%;
+    top: -40px;
+    width: 2600px;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 12%, #000 88%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  }
+
+  @keyframes filmRun {
+    from {
+      transform: translateX(-50%) translate(-260px, 170px) rotate(-18deg);
+    }
+    to {
+      transform: translateX(-50%) translate(260px, -170px) rotate(-18deg);
+    }
+  }
+
+  .clapper {
+    left: -35px;
+    top: 0;
+    width: 360px;
+    height: 450px;
+  }
+
+  .clapper__text {
+    height: 55px;
+    padding: 0 8px;
+  }
+
+  .clapper__track {
+    font-size: 38px;
+    gap: 14px;
+  }
+}
+
+
